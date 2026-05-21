@@ -1,0 +1,40 @@
+2026-05-21 10:40:50,246 Saved processed data to data/processed\processed.csv
+2026-05-21 10:40:50,306 Optuna not available, skipping hyperparameter tuning
+2026-05-21 10:40:50,306 Optuna best params: {}
+2026-05-21 10:41:03,577 Saved processed data to data/processed\processed.csv
+2026-05-21 10:41:03,641 Optuna not available, skipping hyperparameter tuning
+2026-05-21 10:41:03,641 Optuna best params: {}
+2026-05-21 10:41:03,641 Starting walk-forward fold 2
+2026-05-21 10:41:20,344 Saved processed data to data/processed\processed.csv
+2026-05-21 10:41:20,413 Optuna not available, skipping hyperparameter tuning
+2026-05-21 10:41:20,413 Optuna best params: {}
+2026-05-21 10:41:20,413 Starting walk-forward fold 2
+2026-05-21 10:41:51,798 Saved processed data to data/processed\processed.csv
+2026-05-21 10:41:51,869 Optuna not available, skipping hyperparameter tuning
+2026-05-21 10:41:51,869 Optuna best params: {}
+2026-05-21 10:41:51,869 Starting walk-forward fold 2
+2026-05-21 10:47:35,360 Saved processed data to data/processed\processed.csv
+2026-05-21 10:47:35,446 Optuna not available, skipping hyperparameter tuning
+2026-05-21 10:47:35,447 Optuna best params: {}
+2026-05-21 10:47:35,447 Starting walk-forward fold 2
+2026-05-21 10:47:46,544 Starting walk-forward fold 3
+2026-05-21 10:47:57,061 Starting walk-forward fold 4
+2026-05-21 10:48:31,147 Saved processed data to data/processed\processed.csv
+2026-05-21 10:48:31,224 Optuna not available, skipping hyperparameter tuning
+2026-05-21 10:48:31,224 Optuna best params: {}
+2026-05-21 10:48:31,224 Starting walk-forward fold 2
+2026-05-21 10:48:39,746 Starting walk-forward fold 3
+2026-05-21 10:48:49,866 Starting walk-forward fold 4
+2026-05-21 10:49:00,086 matplotlib not available, skipping plot generation
+2026-05-21 10:49:00,086 Walk-forward training complete
+2026-05-21 14:35:23,381 WANDB_API_KEY not set or wandb not installed; skipping wandb initialization
+2026-05-21 14:35:23,530 Saved processed data to data/processed/processed.csv
+2026-05-21 14:36:08,445 Optuna best params: {'hidden': 104, 'layers': 2, 'dropout': 0.22887420741030917, 'lr': 0.0006793487240256738, 'input_window': 165}
+2026-05-21 14:43:19,489 WANDB_API_KEY not set or wandb not installed; skipping wandb initialization
+2026-05-21 14:43:19,781 Saved processed data to data/processed/processed.csv
+2026-05-21 14:43:33,058 Optuna best params: {'hidden': 18, 'layers': 2, 'dropout': 0.3921227890424194, 'lr': 0.007892455716110003, 'input_window': 25}
+2026-05-21 14:43:33,059 Starting walk-forward fold 2
+2026-05-21 14:43:38,063 Starting walk-forward fold 3
+2026-05-21 14:43:44,048 Starting walk-forward fold 4
+2026-05-21 14:43:52,652 generated new fontManager
+2026-05-21 14:43:53,549 Walk-forward training complete
